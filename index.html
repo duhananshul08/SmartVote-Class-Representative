@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SmartVote-Class Representative</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="logo">✓</span>SmartVote</div>
+    <span class="pill">Admin-controlled · time-bound</span>
+  </header>
+  <div class="actions" id="tabs" style="margin-bottom:14px"></div>
+  <ol class="steps" id="steps"></ol>
+  <main id="app"></main>
+  <p class="note">Class project demo. Data lives in this browser only, and the admin password is checked in the page, so this is not a secure election platform.</p>
+</div>
+<div class="toast" id="toast"></div>
+<dialog id="dlg"><form id="dform"><h2 id="dt">Admin password</h2><input id="dpw" type="password" autocomplete="off" placeholder="Admin password"><div id="derr"></div><div class="actions"><button type="submit">Confirm</button><button type="button" class="ghost" id="dcancel">Cancel</button></div></form></dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
